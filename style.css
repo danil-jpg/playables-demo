@@ -1,0 +1,51 @@
+:root {
+  color-scheme: light dark;
+  --bg: light-dark(#eef1f8, #171b2e);
+  --card: light-dark(#ffffff, #232941);
+  --text: light-dark(#1b2040, #eef1f8);
+  --accent: light-dark(#4338ca, #ffc857);
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+  font: 16px/1.5 system-ui, sans-serif;
+}
+main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+h1 { font-size: 2.25rem; line-height: 1.2; }
+p { margin: 8px 0 32px; }
+.games {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+  list-style: none;
+}
+.games a {
+  display: flex;
+  align-items: flex-end;
+  aspect-ratio: 1 / 1;
+  padding: 12px;
+  border: 2px solid transparent;
+  border-radius: 12px;
+  color: #fff;
+  text-decoration: none;
+  background-color: var(--card);
+  background-image: linear-gradient(transparent 50%, rgb(0 0 0 / 85%)), var(--image);
+  background-position: center, var(--position, center);
+  background-size: cover;
+}
+.games a:hover, .games a:focus-visible { border-color: var(--accent); }
+.games strong { font-size: 1.05rem; line-height: 1.3; }
+footer { margin-top: 32px; text-align: center; font-weight: 600; }
+
+#snapchat { --image: url("logos/snapchat.png"); --position: center 35%; }
+#clue { --image: url("logos/clue.png"); }
+#maker-valley { --image: url("logos/maker-valley.png"); }
+#mech { --image: url("logos/mech.png"); }
+#monopoly { --image: url("logos/monopoly.png"); }
+#monopoly-cats { --image: url("logos/monopoly-cats.png"); }
+#circus { --image: url("logos/circus.png"); }
+#booking { --image: url("logos/booking.png"); }
+#pearl-quiz { --image: url("logos/pearl-quiz.png"); --position: left; }
+.games #circus { background-color: #fff; background-size: cover, contain; background-repeat: no-repeat; }
